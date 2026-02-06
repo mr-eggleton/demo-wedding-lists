@@ -1,6 +1,6 @@
 import pytest
 from app import create_app
-from todo import db, Todo, Category
+from wedding import db, Gift, Category
 
 
 @pytest.fixture
@@ -48,10 +48,10 @@ def test_home_page(client):
 def test_add_todo(app, client):
     with app.app_context():
         category = Category.query.first()
-        todo = Todo(task='Test Task', done=False, user_id='default', category_id=category.id)
+        todo = Gift(task='Test Task', done=False, user_id='default', category_id=category.id)
         db.session.add(todo)
         db.session.commit()
-        assert Todo.query.count() >= 1
+        assert Gift.query.count() >= 1
         
 def test_add_todo_via_form(app, client):
     with app.app_context():
@@ -61,7 +61,7 @@ def test_add_todo_via_form(app, client):
             'category_id': category.id
         }, follow_redirects=True)
         assert response.status_code == 200
-        assert Todo.query.filter_by(task='New Test Task').first() is not None
+        assert Gift.query.filter_by(task='New Test Task').first() is not None
 
 def test_privacy_page(client):
     response = client.get('/privacy')
