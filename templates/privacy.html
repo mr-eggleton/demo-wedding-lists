@@ -1,0 +1,78 @@
+{% extends 'layout.html' %}
+{% block title %}Privacy and Cookie Policy{% endblock %}
+{% block main %}
+<h1>Privacy and Cookie Policy</h1>
+<p><strong>Effective Date:</strong> February 5, 2026 </p>
+
+<h2>1. Introduction</h2>
+<p>Welcome to <strong>{{ site.WebsiteName }}</strong>. We are
+    committed to protecting your privacy. This policy explains how we collect, use, and protect information
+    on our website.</p>
+
+<h2>2. Who We Are (Data Controller)</h2>
+<p><strong>{{ site.ControllerName }}</strong> is the
+    data controller responsible for this website.</p>
+<ul>
+    <li><strong>Our Contact
+            Details:</strong> {{ site.ControllerAddress }}</li>
+    <li><strong>Our Website
+            Address:</strong><a href="{{ site.ControllerURL }}">{{ site.ControllerURL }}</a></li>
+</ul>
+
+<h2>3. The Information We Collect</h2>
+<p>This is a simple todo application that runs locally. We <strong>do not collect any personal information</strong> 
+    about you when you use this website.</p>
+<ul>
+    <li>
+        <strong>No User Accounts:</strong> This application does not require login or user accounts.
+    </li>
+    <li>
+        <strong>Local Storage Only:</strong> All todo items are stored in a local database on the server 
+        where the application is running. No personal data or identifiable information is collected or transmitted.
+    </li>
+    <li>
+        <strong>No Tracking:</strong> We do not use cookies, analytics, or any tracking technologies.
+    </li>
+</ul>
+
+<h2>4. How We Use Your Information</h2>
+<p>Since we do not collect personal information, we do not use any information for:</p>
+<ul>
+    <li>Authentication or identification</li>
+    <li>Marketing or analytics</li>
+    <li>Profiling or behavioral tracking</li>
+    <li>Any other purpose</li>
+</ul>
+
+<h2>5. Third-Party Data Sharing</h2>
+<p>We do not share any information with third parties because we do not collect any personal information.</p>
+
+<h2>6. Our Cookie Policy</h2>
+<p>This website <strong>does not use cookies</strong>. We do not use any tracking, analytics, or 
+    advertising cookies.</p>
+<ul>
+    <li>
+        <strong>No cookies required:</strong> The website functions without the need for cookies
+        as it does not require user authentication or session management.
+    </li>
+</ul>
+
+<h2>7. Your Data Protection Rights</h2>
+<p>Under GDPR and UK data protection law, you have rights regarding your personal information. However,
+    since this application does not collect any personal data, these rights do not apply to our service.</p>
+<ul>
+    <li>
+        <strong>The right to be informed:</strong> This policy informs you that we collect no personal data.
+    </li>
+    <li>
+        <strong>The right to access:</strong> There is no personal information to access.
+    </li>
+    <li>
+        <strong>The right to erasure:</strong> There is no personal information to erase.
+    </li>
+</ul>
+
+<h2>8. Updates to this Policy</h2>
+<p>We may update this policy from time to time if the functionality of the application changes.
+    The latest version will always be posted on this page.</p>
+{% endblock %}
